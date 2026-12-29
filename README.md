@@ -1,191 +1,118 @@
-<div align="center">
-  <img src="./assets/github-banner.png" width="100%" alt="Davi Alexandre — GitHub Banner">
-</div>
- 
  <div align="center">
 
 # Davi Alexandre
 
 ### AI Developer in Progress
 
-**Artificial Intelligence · Software Development · Automation**
+Artificial Intelligence · AI Agents · Software Development · Automation
 
-<br/>
-
-<img src="https://img.shields.io/badge/AI-8DC9B0?style=for-the-badge&logo=probot&logoColor=20242D" />
-<img src="https://img.shields.io/badge/SOFTWARE_DEVELOPMENT-73BCE8?style=for-the-badge&logo=visualstudiocode&logoColor=20242D" />
-<img src="https://img.shields.io/badge/AUTOMATION-E77B65?style=for-the-badge&logo=githubactions&logoColor=white" />
-
-<br/>
+[![Focus](https://img.shields.io/badge/FOCUS-Artificial%20Intelligence-B6403A?style=flat-square)](https://github.com/daviii-alexandre)
+[![Learning](https://img.shields.io/badge/STATUS-Always%20Learning-252525?style=flat-square)](https://github.com/daviii-alexandre)
 
 *Learning to build. Building to evolve.*
 
-<br/>
-
-**水 · 土 · 火 · 風**
-
-*Water · Earth · Fire · Air*
+和 · 探究 · 創造
 
 </div>
 
 ---
 
-## 01. About Me
+## About Me
 
-Hi! I'm **Davi Alexandre**, an aspiring developer exploring the intersection of artificial intelligence, software development and automation.
+I'm an aspiring developer exploring the intersection of **Artificial Intelligence, Software Engineering, and Automation**.
 
-I'm currently building my foundation in programming while expanding my knowledge of AI systems, development workflows and practical applications.
+My journey started with programming fundamentals and Python. Today, I'm expanding my knowledge toward AI-powered applications, intelligent agents, and new ways of building software.
 
-My interests include:
+I believe technology is most meaningful when it helps transform ideas into practical solutions.
 
-- Artificial Intelligence and AI-powered applications.
-- AI agents, tools and orchestration.
-- Spec-Driven Development (SDD).
-- Software development with AI assistance.
-- Python and intelligent automation.
+---
 
-**My goal:** develop useful software, understand how intelligent systems work and turn ideas into practical projects.
+## Current Focus
 
-## 02. Current Path
+| Area | What I'm Exploring |
+|---|---|
+| Artificial Intelligence | AI models, APIs and practical applications |
+| AI Agents | Agent architecture, tools and workflows |
+| Software Development | Application architecture and development practices |
+| Spec-Driven Development | Building software through structured specifications |
+| Automation | Intelligent workflows and process automation |
 
-My learning journey is organized around a few interconnected areas.
+---
 
-| Area | Current focus |
-|:--|:--|
-| **Artificial Intelligence** | Models, AI applications and agents |
-| **Agent Development** | Tools, orchestration and workflows |
-| **Software Engineering** | Architecture, structure and maintainability |
-| **Spec-Driven Development** | Planning and specification-driven workflows |
-| **Automation** | Python, integrations and repetitive tasks |
+## Featured Projects
 
-I believe understanding the fundamentals is just as important as learning to use new tools.
+### 01. KAIZEN — Personal Organization Platform
 
-## 03. Tech Stack
+A modular platform designed to bring different areas of life together, including projects, games, reading and personal organization.
 
-### Programming & Development
+- React + TypeScript
+- Local-first architecture
+- Offline data persistence
+- Modular development
 
-<div align="center">
+[View Repository →](https://github.com/daviii-alexandre/kaizen)
 
-<img src="https://skillicons.dev/icons?i=python,ts,react,vite,html,css" alt="Programming and development technologies"/>
+### 02. Python Learning Journey
 
-</div>
+A collection of exercises and projects developed while studying Python programming.
 
-### Tools & Workflow
+- Programming fundamentals
+- Logic and problem-solving
+- Practical exercises
 
-<div align="center">
+[View Repository →](https://github.com/daviii-alexandre/CursoemVideo-Python)
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" alt="Development tools"/>
+---
 
-</div>
+## Tech Stack
 
-### Exploring
+**Languages & Development**
 
-- AI models and APIs.
-- Agent frameworks and orchestration.
-- SQL and databases.
-- Intelligent automation.
-- Local AI and AI-powered devices.
+![My Skills](https://skillicons.dev/icons?i=python,ts,react,vite,html,css)
 
-*Technologies are presented according to my learning and practical experience.*
+**Tools & Environment**
 
-## 04. Featured Projects
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux)
 
-Projects are where knowledge becomes something tangible.
+**Currently Exploring**
 
-### KAIZEN — 改善
+Artificial Intelligence · LLMs · AI Agents · APIs · Automation · Software Architecture
 
-**Personal Organization & Continuous Development**
+---
 
-A modular personal platform designed to organize different areas of life, track progress and bring everyday activities together.
+## Learning Journey
 
-- React + TypeScript.
-- Local-first architecture.
-- IndexedDB with Dexie.
-- Modular application structure.
+I'm continuously developing my technical foundation while exploring new possibilities in AI and software engineering.
 
-[Explore KAIZEN](https://github.com/daviii-alexandre/kaizen)
+**Foundations** — Programming logic, Python and Git.
 
-### Curso em Vídeo — Python
+**Development** — Web development, TypeScript, React and application architecture.
 
-**Programming Fundamentals**
+**Current Exploration** — Artificial intelligence, agent systems, automation and Spec-Driven Development.
 
-A repository containing exercises and challenges from Gustavo Guanabara's Python course.
+**Future Direction** — Building practical AI-powered applications and intelligent systems.
 
-Topics include programming logic, data structures, functions and problem-solving.
+---
 
-[Explore the repository](https://github.com/daviii-alexandre/CursoemVideo-Python)
+## Beyond Code
 
-### Future Projects
+When I'm not studying or building projects, I enjoy:
 
-I'm also interested in developing projects involving:
-
-- AI agents and personal assistants.
-- Intelligent automation.
-- AI integrations with everyday devices.
-- Local AI applications.
-
-*New projects will be featured here as they become available.*
-
-## 05. Learning Journey
-
-My development is an ongoing process.
-
-| Stage | Focus |
-|:--|:--|
-| Foundations | Programming logic and Python |
-| Development | Git, GitHub and software fundamentals |
-| Current exploration | Artificial Intelligence and agents |
-| Next challenges | APIs, SQL and Linux |
-| Long-term direction | Intelligent applications and automation |
-
-**One step at a time.**
-
-The objective isn't to collect technologies, but to understand them well enough to build something meaningful.
-
-## 06. Beyond Code
-
-Technology is only one part of who I am.
-
-- 🎵 Music and sound.
-- 🎮 Adventure and exploration games.
-- 📚 Reading and continuous learning.
-- 🌊 Avatar: The Last Airbender and The Legend of Korra.
-- 💡 Exploring ideas and discovering new possibilities.
-
-## 07. A Personal Philosophy
-
-<div align="center">
-
-### Balance brings strength. Progress comes from practice.
-
-**水 · 土 · 火 · 風**
-
-*Water teaches adaptability.*
-
-*Earth teaches stability.*
-
-*Fire represents transformation.*
-
-*Air represents freedom.*
-
-<br/>
-
-Learning from different perspectives is part of becoming a better developer.
-
-</div>
+- 🎮 Adventure and exploration games
+- 🎵 Music
+- 📚 Reading and discovering new ideas
+- 🇯🇵 Japanese culture and design
+- 🌱 Learning something new
 
 ---
 
 <div align="center">
 
-### Keep learning. Keep building. Keep evolving.
+### 継続は力なり
+*Consistency creates strength.*
 
-<br/>
+**Keep learning. Keep building. Keep evolving.**
 
-**Davi Alexandre**
-
-`AI Developer in Progress`
-
-*Learning to build. Building to evolve.*
+Davi Alexandre · AI Developer in Progress
 
 </div>
