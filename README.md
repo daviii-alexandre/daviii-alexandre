@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./assets/github-banner.png" width="100%" alt="Davi Alexandre — GitHub Banner">
+</div>
+ 
  <div align="center">
 
 # Davi Alexandre
