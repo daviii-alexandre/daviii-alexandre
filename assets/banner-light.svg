@@ -15,7 +15,7 @@
 <text x="580" y="202" font-size="12.5" fill="#345480" font-family="sans-serif">Aplicações e arquitetura</text>
 <text x="580" y="240" font-size="12.5" font-weight="600" fill="#345480" font-family="sans-serif">TypeScript · React · Python</text><rect x="768" y="96" width="192" height="168" rx="14" fill="#efe6d0" stroke="#d8cdb4"/>
 <text x="788" y="140" font-size="26" fill="#c13f34" font-family="serif">知能</text>
-<text x="788" y="178" font-size="17.5" font-weight="700" fill="#173054" font-family="sans-serif">IA & Agentes</text>
+<text x="788" y="178" font-size="17.5" font-weight="700" fill="#173054" font-family="sans-serif">IA &amp; Agentes</text>
 <text x="788" y="202" font-size="12.5" fill="#345480" font-family="sans-serif">Inteligência aplicada</text>
 <text x="788" y="240" font-size="12.5" font-weight="600" fill="#345480" font-family="sans-serif">Agentes · LLMs · APIs</text><rect x="976" y="96" width="192" height="168" rx="14" fill="#efe6d0" stroke="#d8cdb4"/>
 <text x="996" y="140" font-size="26" fill="#c13f34" font-family="serif">自動</text>
