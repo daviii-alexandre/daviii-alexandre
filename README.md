@@ -1,4 +1,6 @@
- <div align="center">
+<div align="center">
+
+<img src="assets/mascote-acenando.png" width="240" alt="Mascote do perfil acenando" />
 
 # Davi Alexandre
 
@@ -6,12 +8,13 @@
 
 Artificial Intelligence · AI Agents · Software Development · Automation
 
-[![Focus](https://img.shields.io/badge/FOCUS-Artificial%20Intelligence-B6403A?style=flat-square)](https://github.com/daviii-alexandre)
+[![Focus](https://img.shields.io/badge/FOCUS-Artificial%20Intelligence-2E4A67?style=flat-square)](https://github.com/daviii-alexandre)
 [![Learning](https://img.shields.io/badge/STATUS-Always%20Learning-252525?style=flat-square)](https://github.com/daviii-alexandre)
 
 *Learning to build. Building to evolve.*
 
-和 · 探究 · 創造
+塵も積もれば山となる
+*Até a poeira, acumulada, vira montanha.*
 
 </div>
 
@@ -24,6 +27,12 @@ I'm an aspiring developer exploring the intersection of **Artificial Intelligenc
 My journey started with programming fundamentals and Python. Today, I'm expanding my knowledge toward AI-powered applications, intelligent agents, and new ways of building software.
 
 I believe technology is most meaningful when it helps transform ideas into practical solutions.
+
+> The little ronin in indigo who lives in this profile keeps an eye on everything around here — commits, repositories, and the occasional nap on the contribution graph. The milk bottle on his chest? That's an easter egg. 🥛
+
+<div align="center">
+<img src="assets/mascote-codando.png" width="340" alt="Mascote codando sentado de pernas cruzadas" />
+</div>
 
 ---
 
@@ -40,6 +49,8 @@ I believe technology is most meaningful when it helps transform ideas into pract
 ---
 
 ## Featured Projects
+
+<img align="right" src="assets/mascote-espiando.png" width="220" alt="Mascote espiando por trás da seção de projetos" />
 
 ### 01. KAIZEN — Personal Organization Platform
 
@@ -107,6 +118,8 @@ When I'm not studying or building projects, I enjoy:
 ---
 
 <div align="center">
+
+<img src="assets/mascote-dormindo.png" width="360" alt="Mascote dormindo enrolado no haori" />
 
 ### 継続は力なり
 *Consistency creates strength.*
