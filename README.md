@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Davi Alexandre. Desenvolvedor em formação, aprendendo IA construindo projetos reais.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=3">
+  <img src="assets/banner-light.svg?v=3" alt="Davi Alexandre. Desenvolvedor em formação, aprendendo IA construindo projetos reais.">
 </picture>
 
 Desenvolvedor em formação, com foco em **Inteligência Artificial, agentes e automação**. Comecei com fundamentos de programação e Python; hoje meu caminho é aprender IA construindo coisas reais, em vez de só seguir cursos — programação entra no processo, projeto a projeto.
