@@ -1,17 +1,16 @@
 <div align="center">
 
-<img src="assets/mascote-acenando.png" width="240" alt="Mascote do perfil acenando" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:16233a,100:2e4a67&height=180&section=header&text=DAVI%20ALEXANDRE&fontSize=42&fontColor=e8e3d8&fontAlignY=38&desc=AI%20Developer%20in%20Progress&descSize=16&descColor=9fb4cc&descAlignY=58" width="100%" alt="Banner escuro azul-marinho com o nome Davi Alexandre" />
 
-# Davi Alexandre
+<img src="assets/mascote-acenando.png" width="220" alt="Mascote de haori índigo acenando" />
 
-### AI Developer in Progress
+### 静けさ · 規律 · 進化
+*Calm · Discipline · Evolution*
 
 Artificial Intelligence · AI Agents · Software Development · Automation
 
-[![Focus](https://img.shields.io/badge/FOCUS-Artificial%20Intelligence-2E4A67?style=flat-square)](https://github.com/daviii-alexandre)
-[![Learning](https://img.shields.io/badge/STATUS-Always%20Learning-252525?style=flat-square)](https://github.com/daviii-alexandre)
-
-*Learning to build. Building to evolve.*
+[![Focus](https://img.shields.io/badge/FOCUS-Artificial%20Intelligence-2e4a67?style=flat-square&labelColor=0d1117)](https://github.com/daviii-alexandre)
+[![Status](https://img.shields.io/badge/STATUS-Always%20Learning-16233a?style=flat-square&labelColor=0d1117)](https://github.com/daviii-alexandre)
 
 塵も積もれば山となる
 *Até a poeira, acumulada, vira montanha.*
@@ -20,7 +19,7 @@ Artificial Intelligence · AI Agents · Software Development · Automation
 
 ---
 
-## About Me
+## 私について · About Me
 
 I'm an aspiring developer exploring the intersection of **Artificial Intelligence, Software Engineering, and Automation**.
 
@@ -31,14 +30,14 @@ I believe technology is most meaningful when it helps transform ideas into pract
 > The little ronin in indigo who lives in this profile keeps an eye on everything around here — commits, repositories, and the occasional nap on the contribution graph. The milk bottle on his chest? That's an easter egg. 🥛
 
 <div align="center">
-<img src="assets/mascote-codando.png" width="340" alt="Mascote codando sentado de pernas cruzadas" />
+<img src="assets/mascote-codando.png" width="330" alt="Mascote codando sentado de pernas cruzadas" />
 </div>
 
 ---
 
-## Current Focus
+## 現在 · Current Focus
 
-| Area | What I'm Exploring |
+| 領域 Area | 探索 Exploring |
 |---|---|
 | Artificial Intelligence | AI models, APIs and practical applications |
 | AI Agents | Agent architecture, tools and workflows |
@@ -48,11 +47,11 @@ I believe technology is most meaningful when it helps transform ideas into pract
 
 ---
 
-## Featured Projects
+## 作品 · Featured Projects
 
-<img align="right" src="assets/mascote-espiando.png" width="220" alt="Mascote espiando por trás da seção de projetos" />
+<img align="right" src="assets/mascote-espiando.png" width="210" alt="Mascote espiando por trás da seção de projetos" />
 
-### 01. KAIZEN — Personal Organization Platform
+### 一 · KAIZEN — Personal Organization Platform
 
 A modular platform designed to bring different areas of life together, including projects, games, reading and personal organization.
 
@@ -63,7 +62,7 @@ A modular platform designed to bring different areas of life together, including
 
 [View Repository →](https://github.com/daviii-alexandre/kaizen)
 
-### 02. Python Learning Journey
+### 二 · Python Learning Journey
 
 A collection of exercises and projects developed while studying Python programming.
 
@@ -73,17 +72,19 @@ A collection of exercises and projects developed while studying Python programmi
 
 [View Repository →](https://github.com/daviii-alexandre/CursoemVideo-Python)
 
+<br clear="right" />
+
 ---
 
-## Tech Stack
+## 道具 · Tech Stack
 
 **Languages & Development**
 
-![My Skills](https://skillicons.dev/icons?i=python,ts,react,vite,html,css)
+![My Skills](https://skillicons.dev/icons?i=python,ts,react,vite,html,css&theme=dark)
 
 **Tools & Environment**
 
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux)
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark)
 
 **Currently Exploring**
 
@@ -91,23 +92,19 @@ Artificial Intelligence · LLMs · AI Agents · APIs · Automation · Software A
 
 ---
 
-## Learning Journey
+## 歩み · Learning Journey
 
-I'm continuously developing my technical foundation while exploring new possibilities in AI and software engineering.
+**基礎 Foundations** — Programming logic, Python and Git.
 
-**Foundations** — Programming logic, Python and Git.
+**開発 Development** — Web development, TypeScript, React and application architecture.
 
-**Development** — Web development, TypeScript, React and application architecture.
+**探索 Current Exploration** — Artificial intelligence, agent systems, automation and Spec-Driven Development.
 
-**Current Exploration** — Artificial intelligence, agent systems, automation and Spec-Driven Development.
-
-**Future Direction** — Building practical AI-powered applications and intelligent systems.
+**未来 Future Direction** — Building practical AI-powered applications and intelligent systems.
 
 ---
 
-## Beyond Code
-
-When I'm not studying or building projects, I enjoy:
+## コードの外 · Beyond Code
 
 - 🎮 Adventure and exploration games
 - 🎵 Music
@@ -119,13 +116,13 @@ When I'm not studying or building projects, I enjoy:
 
 <div align="center">
 
-<img src="assets/mascote-dormindo.png" width="360" alt="Mascote dormindo enrolado no haori" />
+<img src="assets/mascote-dormindo.png" width="350" alt="Mascote dormindo enrolado no haori" />
 
 ### 継続は力なり
 *Consistency creates strength.*
 
 **Keep learning. Keep building. Keep evolving.**
 
-Davi Alexandre · AI Developer in Progress
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2e4a67,50:16233a,100:0d1117&height=110&section=footer" width="100%" alt="Rodapé escuro azul-marinho" />
 
 </div>
