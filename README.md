@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-v7-dark.svg">
-  <img src="assets/banner-v7-light.svg" alt="Davi Alexandre. Desenvolvedor em formação, aprendendo IA construindo projetos reais.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-v8-dark.svg">
+  <img src="assets/banner-v8-light.svg" alt="Davi Alexandre. Desenvolvedor em formação, aprendendo IA construindo projetos reais.">
 </picture>
 
 <div align="center">
