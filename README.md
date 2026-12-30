@@ -1,23 +1,9 @@
 <div align="center">
 
-<img src="assets/hero.jpg" width="100%" alt="Davi Alexandre — Desenvolvedor, IA & Agentes, Brasil. Arte escura japonesa com ensō, Monte Fuji, onda e torii" />
+<img src="assets/hero-ukiyoe.jpg" width="100%" alt="Davi Alexandre — Desenvolvedor, IA & Agentes, Brasil. Gravura ukiyo-e com grande onda, Monte Fuji e sol vermelho" />
 
-</div>
-
-### STACK PRINCIPAL
-
-![Stack](https://skillicons.dev/icons?i=ts,react,vite,python,html,css,git,github,vscode,linux&theme=dark)
-
----
-
-### GITHUB
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=daviii-alexandre&hide_border=true&background=0A0F1E&stroke=16233A&ring=6E96C8&fire=6E96C8&currStreakNum=E8E3D8&sideNums=E8E3D8&currStreakLabel=9FB4CC&sideLabels=9FB4CC&dates=7A8CA3" height="165" alt="Sequência de contribuições" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=daviii-alexandre&theme=github_dark" height="165" alt="Repositórios por linguagem" />
-
-<img src="https://ghchart.rshah.org/2e4a67/daviii-alexandre" width="100%" alt="Gráfico de contribuições" />
+### 塵も積もれば山となる
+*Até a poeira, acumulada, vira montanha.*
 
 </div>
 
@@ -25,9 +11,9 @@
 
 ## 私について · Sobre
 
-Desenvolvedor em formação explorando a interseção entre **Inteligência Artificial, Engenharia de Software e Automação**. Comecei com fundamentos de programação e Python; hoje expando para aplicações com IA, agentes inteligentes e novas formas de construir software.
+Desenvolvedor em formação explorando a interseção entre **Inteligência Artificial, Engenharia de Software e Automação**.
 
-> O roninzinho de índigo que mora neste perfil fica de olho em tudo por aqui — commits, repositórios e a soneca ocasional no gráfico de contribuições. A garrafinha de leite no peito dele? É um easter egg. 🥛
+Comecei com fundamentos de programação e Python. Hoje, expando para aplicações com IA, agentes inteligentes e novas formas de construir software — com calma, precisão e estética, um commit de cada vez.
 
 ## 現在 · Foco atual
 
@@ -41,9 +27,15 @@ Desenvolvedor em formação explorando a interseção entre **Inteligência Arti
 
 ---
 
-## 作品 · Projetos
+## 道具 · Stack principal
 
-<img align="right" src="assets/mascote-espiando.png" width="110" alt="Mascote espiando por trás da seção de projetos" />
+![Stack](https://skillicons.dev/icons?i=ts,react,vite,python,html,css,git,github,vscode,linux)
+
+**Explorando:** Inteligência Artificial · LLMs · Agentes de IA · APIs · Automação · Arquitetura de Software
+
+---
+
+## 作品 · Projetos
 
 ### 一 · KAIZEN — Plataforma pessoal de organização
 
@@ -59,8 +51,6 @@ Exercícios e projetos desenvolvidos estudando Python: fundamentos, lógica e re
 
 [Ver repositório →](https://github.com/daviii-alexandre/CursoemVideo-Python)
 
-<br clear="right" />
-
 ---
 
 ## 歩み · Jornada
@@ -70,6 +60,21 @@ Exercícios e projetos desenvolvidos estudando Python: fundamentos, lógica e re
 **探索 Exploração atual** — IA, sistemas de agentes, automação e Spec-Driven Development.
 **未来 Direção futura** — Aplicações práticas com IA e sistemas inteligentes.
 
+---
+
+## 記録 · GitHub
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=daviii-alexandre&hide_border=true&background=F5EFE0&stroke=D8CDB4&ring=173054&fire=C13F34&currStreakNum=173054&sideNums=173054&currStreakLabel=345480&sideLabels=345480&dates=6B7C94" height="165" alt="Sequência de contribuições" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=daviii-alexandre&theme=github" height="165" alt="Repositórios por linguagem" />
+
+<img src="https://ghchart.rshah.org/173054/daviii-alexandre" width="100%" alt="Gráfico de contribuições" />
+
+</div>
+
+---
+
 ## コードの外 · Além do código
 
 🎮 Jogos de aventura e exploração · 🎵 Música · 📚 Leitura · 🇯🇵 Cultura e design japonês · 🌱 Aprender algo novo
@@ -77,8 +82,6 @@ Exercícios e projetos desenvolvidos estudando Python: fundamentos, lógica e re
 ---
 
 <div align="center">
-
-<img src="assets/mascote-dormindo.png" width="170" alt="Mascote dormindo enrolado no haori" />
 
 ### 継続は力なり
 *Consistência cria força.*
