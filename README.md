@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=5">
-  <img src="assets/banner-light.svg?v=5" alt="Davi Alexandre. Desenvolvedor em formação, aprendendo IA construindo projetos reais.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=6">
+  <img src="assets/banner-light.svg?v=6" alt="Davi Alexandre. Desenvolvedor em formação, aprendendo IA construindo projetos reais.">
 </picture>
 
 <div align="center">
@@ -78,12 +78,17 @@ Desenvolvedor em formação, com foco em **Inteligência Artificial, agentes e a
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=daviii-alexandre&hide_border=true&background=F5EFE0&stroke=D8CDB4&ring=173054&fire=C13F34&currStreakNum=173054&sideNums=173054&currStreakLabel=345480&sideLabels=345480&dates=6B7C94" height="165" alt="Sequência de contribuições" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=daviii-alexandre&theme=github" height="165" alt="Repositórios por linguagem" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=daviii-alexandre&amp;hide_border=true&amp;background=0D1626&amp;stroke=2E4A67&amp;ring=C13F34&amp;fire=C13F34&amp;currStreakNum=F0EAD8&amp;sideNums=F0EAD8&amp;currStreakLabel=9FB4CC&amp;sideLabels=9FB4CC&amp;dates=6B7C94">
+  <img src="https://streak-stats.demolab.com/?user=daviii-alexandre&hide_border=true&background=F5EFE0&stroke=D8CDB4&ring=C13F34&fire=C13F34&currStreakNum=173054&sideNums=173054&currStreakLabel=345480&sideLabels=345480&dates=6B7C94" height="165" alt="Sequência de contribuições" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=daviii-alexandre&amp;theme=github_dark">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=daviii-alexandre&theme=github" height="165" alt="Repositórios por linguagem" />
+</picture>
 
 <br>
-
-<img src="https://ghchart.rshah.org/173054/daviii-alexandre" width="100%" alt="Gráfico de contribuições" />
+<sub>記録 — cada quadradinho é um dia de caminho. 継続は力なり</sub>
 
 </div>
 
