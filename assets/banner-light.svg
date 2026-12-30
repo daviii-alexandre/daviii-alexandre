@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<rect width="1200" height="360" fill="#f5efe0"/>
+<circle cx="1052" cy="74" r="46" fill="#c13f34" opacity="0.92"/>
+<path d="M0 360 L0 322 Q150 292 300 318 T600 314 T900 320 T1200 306 L1200 360 Z" fill="#173054" opacity="0.9"/>
+<path d="M0 360 L0 338 Q180 314 360 334 T720 332 T1200 328 L1200 360 Z" fill="#345480" opacity="0.85"/>
+<text x="56" y="86" font-size="15" letter-spacing="4" fill="#345480" font-family="sans-serif">OLÁ, EU SOU</text>
+<text x="54" y="152" font-size="57" font-weight="600" fill="#173054" font-family="Georgia,serif">Davi Alexandre<tspan fill="#c13f34">.</tspan></text>
+<text x="56" y="196" font-size="19" fill="#345480" font-family="sans-serif">Desenvolvedor em formação,</text>
+<text x="56" y="226" font-size="19" font-weight="600" fill="#173054" font-family="sans-serif">aprendendo IA construindo projetos reais.</text>
+<rect x="56" y="252" width="252" height="34" rx="17" fill="none" stroke="#d8cdb4"/>
+<text x="74" y="274" font-size="13.5" font-weight="600" fill="#345480" font-family="sans-serif">Desenvolvimento  ·  IA &amp; Agentes</text>
+<rect x="560" y="96" width="192" height="168" rx="14" fill="#efe6d0" stroke="#d8cdb4"/>
+<text x="580" y="140" font-size="26" fill="#c13f34" font-family="serif">開発</text>
+<text x="580" y="178" font-size="17.5" font-weight="700" fill="#173054" font-family="sans-serif">Desenvolvimento</text>
+<text x="580" y="202" font-size="12.5" fill="#345480" font-family="sans-serif">Aplicações e arquitetura</text>
+<text x="580" y="240" font-size="12.5" font-weight="600" fill="#345480" font-family="sans-serif">TypeScript · React · Python</text><rect x="768" y="96" width="192" height="168" rx="14" fill="#efe6d0" stroke="#d8cdb4"/>
+<text x="788" y="140" font-size="26" fill="#c13f34" font-family="serif">知能</text>
+<text x="788" y="178" font-size="17.5" font-weight="700" fill="#173054" font-family="sans-serif">IA & Agentes</text>
+<text x="788" y="202" font-size="12.5" fill="#345480" font-family="sans-serif">Inteligência aplicada</text>
+<text x="788" y="240" font-size="12.5" font-weight="600" fill="#345480" font-family="sans-serif">Agentes · LLMs · APIs</text><rect x="976" y="96" width="192" height="168" rx="14" fill="#efe6d0" stroke="#d8cdb4"/>
+<text x="996" y="140" font-size="26" fill="#c13f34" font-family="serif">自動</text>
+<text x="996" y="178" font-size="17.5" font-weight="700" fill="#173054" font-family="sans-serif">Automação</text>
+<text x="996" y="202" font-size="12.5" fill="#345480" font-family="sans-serif">Menos trabalho manual</text>
+<text x="996" y="240" font-size="12.5" font-weight="600" fill="#345480" font-family="sans-serif">Workflows · MCP · Scripts</text>
+<text x="1150" y="150" font-size="20" fill="#345480" font-family="serif" writing-mode="vertical-rl">改善の道</text>
+</svg>
