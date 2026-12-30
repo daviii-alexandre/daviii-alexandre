@@ -14,8 +14,8 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=daviii-alexandre&show_icons=true&hide_border=true&bg_color=0a0f1e&title_color=e8e3d8&text_color=9fb4cc&icon_color=6e96c8" height="165" alt="Estatísticas do GitHub" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=daviii-alexandre&layout=compact&hide_border=true&bg_color=0a0f1e&title_color=e8e3d8&text_color=9fb4cc" height="165" alt="Linguagens mais usadas" />
+<img src="https://streak-stats.demolab.com/?user=daviii-alexandre&hide_border=true&background=0A0F1E&stroke=16233A&ring=6E96C8&fire=6E96C8&currStreakNum=E8E3D8&sideNums=E8E3D8&currStreakLabel=9FB4CC&sideLabels=9FB4CC&dates=7A8CA3" height="165" alt="Sequência de contribuições" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=daviii-alexandre&theme=github_dark" height="165" alt="Repositórios por linguagem" />
 
 <img src="https://ghchart.rshah.org/2e4a67/daviii-alexandre" width="100%" alt="Gráfico de contribuições" />
 
