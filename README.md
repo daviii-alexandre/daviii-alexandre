@@ -1,66 +1,51 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Davi Alexandre. Desenvolvedor em formação, aprendendo IA construindo projetos reais.">
+</picture>
 
-<img src="assets/hero-ukiyoe.jpg" width="100%" alt="Davi Alexandre — Desenvolvedor, IA & Agentes, Brasil. Gravura ukiyo-e com grande onda, Monte Fuji e sol vermelho" />
+Desenvolvedor em formação, com foco em **Inteligência Artificial, agentes e automação**. Comecei com fundamentos de programação e Python; hoje meu caminho é aprender IA construindo coisas reais, em vez de só seguir cursos — programação entra no processo, projeto a projeto.
 
-### 塵も積もれば山となる
-*Até a poeira, acumulada, vira montanha.*
-
-</div>
-
----
-
-## 私について · Sobre
-
-Desenvolvedor em formação explorando a interseção entre **Inteligência Artificial, Engenharia de Software e Automação**.
-
-Comecei com fundamentos de programação e Python. Hoje, expando para aplicações com IA, agentes inteligentes e novas formas de construir software — com calma, precisão e estética, um commit de cada vez.
-
-## 現在 · Foco atual
-
-| 領域 Área | 探索 Explorando |
-|---|---|
-| Inteligência Artificial | Modelos, APIs e aplicações práticas |
-| Agentes de IA | Arquitetura de agentes, ferramentas e workflows |
-| Desenvolvimento | Arquitetura de aplicações e boas práticas |
-| Spec-Driven Development | Software construído a partir de especificações |
-| Automação | Workflows inteligentes e automação de processos |
-
----
-
-## 道具 · Stack principal
-
-![Stack](https://skillicons.dev/icons?i=ts,react,vite,python,html,css,git,github,vscode,linux)
-
-**Explorando:** Inteligência Artificial · LLMs · Agentes de IA · APIs · Automação · Arquitetura de Software
-
----
+Os projetos abaixo foram desenvolvidos com apoio de agentes de IA: eu defino o objetivo e as regras, acompanho cada etapa, reviso, testo, ajusto os detalhes e vou aprendendo e aplicando no processo. 塵も積もれば山となる — até a poeira, acumulada, vira montanha.
 
 ## 作品 · Projetos
 
-### 一 · KAIZEN — Plataforma pessoal de organização
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/daviii-alexandre/kaizen">KAIZEN — Plataforma pessoal</a></h3>
+      <b>O que é:</b> central pessoal que reúne tarefas, hábitos, calendário, projetos, leituras, jogos, finanças e notas num lugar só.<br>
+      <b>Objetivo:</b> parar de me espalhar entre abas e aplicativos e ter um hub próprio, do meu jeito.<br>
+      <b>Como foi feito:</b> defini o produto e a identidade (改善, ensō, índigo) e construí com apoio de agentes de IA, iterando no uso real em PC, tablet e celular.
+      <br><br>
+      <code>React</code> <code>TypeScript</code> <code>Local-first</code> <code>PWA</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/daviii-alexandre/CursoemVideo-Python">Jornada Python</a></h3>
+      <b>O que é:</b> exercícios e projetos da minha base em Python.<br>
+      <b>Objetivo:</b> dominar lógica e fundamentos que sustentam tudo o que vem depois.<br>
+      <b>Como foi feito:</b> estudo prático, exercício a exercício, com revisão e refatoração.
+      <br><br>
+      <code>Python</code> <code>Lógica</code> <code>Fundamentos</code>
+    </td>
+  </tr>
+</table>
 
-Plataforma modular que reúne diferentes áreas da vida: projetos, jogos, leitura e organização pessoal.
+### MCP pessoal & automações *(em desenvolvimento)*
 
-- React + TypeScript · arquitetura local-first · persistência offline
+**O que é:** infraestrutura própria para agentes de IA trabalharem nos meus projetos com segurança e sob meu controle.
+**Objetivo:** transformar IA em parceira de engenharia de verdade, não só chat.
+**Como está sendo feito:** especificação primeiro, prova de conceito depois, uma ferramenta liberada por vez.
 
-[Ver repositório →](https://github.com/daviii-alexandre/kaizen)
+<code>MCP</code> <code>Agentes de IA</code> <code>Automação</code>
 
-### 二 · Jornada Python
+## 道具 · Principais conhecimentos
 
-Exercícios e projetos desenvolvidos estudando Python: fundamentos, lógica e resolução de problemas.
-
-[Ver repositório →](https://github.com/daviii-alexandre/CursoemVideo-Python)
-
----
-
-## 歩み · Jornada
-
-**基礎 Fundamentos** — Lógica de programação, Python e Git.
-**開発 Desenvolvimento** — Web, TypeScript, React e arquitetura de aplicações.
-**探索 Exploração atual** — IA, sistemas de agentes, automação e Spec-Driven Development.
-**未来 Direção futura** — Aplicações práticas com IA e sistemas inteligentes.
-
----
+| Desenvolvimento | IA & Agentes | Ferramentas |
+|---|---|---|
+| TypeScript e React | Agentes de IA | Git e GitHub |
+| Python | LLMs e APIs | VS Code |
+| HTML e CSS | Spec-Driven Development | Linux |
+| Arquitetura local-first | Automação de workflows | Cloudflare Pages |
 
 ## 記録 · GitHub
 
@@ -73,13 +58,9 @@ Exercícios e projetos desenvolvidos estudando Python: fundamentos, lógica e re
 
 </div>
 
----
+## 目標 · Objetivo
 
-## コードの外 · Além do código
-
-🎮 Jogos de aventura e exploração · 🎵 Música · 📚 Leitura · 🇯🇵 Cultura e design japonês · 🌱 Aprender algo novo
-
----
+Crescer como desenvolvedor na área de IA construindo produtos reais — o Kaizen até a versão 1.0 é o projeto central de 2027 — e transformar esse caminho em portfólio e oportunidade profissional.
 
 <div align="center">
 
