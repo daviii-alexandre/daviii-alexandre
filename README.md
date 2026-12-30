@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:16233a,100:2e4a67&height=180&section=header&text=DAVI%20ALEXANDRE&fontSize=42&fontColor=e8e3d8&fontAlignY=38&desc=AI%20Developer%20in%20Progress&descSize=16&descColor=9fb4cc&descAlignY=58" width="100%" alt="Banner escuro azul-marinho com o nome Davi Alexandre" />
 
-<img src="assets/mascote-acenando.png" width="220" alt="Mascote de haori índigo acenando" />
+<img src="assets/mascote-acenando.png" width="140" alt="Mascote de haori índigo acenando" />
 
 ### 静けさ · 規律 · 進化
 *Calm · Discipline · Evolution*
@@ -30,7 +30,7 @@ I believe technology is most meaningful when it helps transform ideas into pract
 > The little ronin in indigo who lives in this profile keeps an eye on everything around here — commits, repositories, and the occasional nap on the contribution graph. The milk bottle on his chest? That's an easter egg. 🥛
 
 <div align="center">
-<img src="assets/mascote-codando.png" width="330" alt="Mascote codando sentado de pernas cruzadas" />
+<img src="assets/mascote-codando.png" width="200" alt="Mascote codando sentado de pernas cruzadas" />
 </div>
 
 ---
@@ -49,7 +49,7 @@ I believe technology is most meaningful when it helps transform ideas into pract
 
 ## 作品 · Featured Projects
 
-<img align="right" src="assets/mascote-espiando.png" width="210" alt="Mascote espiando por trás da seção de projetos" />
+<img align="right" src="assets/mascote-espiando.png" width="130" alt="Mascote espiando por trás da seção de projetos" />
 
 ### 一 · KAIZEN — Personal Organization Platform
 
@@ -116,7 +116,7 @@ Artificial Intelligence · LLMs · AI Agents · APIs · Automation · Software A
 
 <div align="center">
 
-<img src="assets/mascote-dormindo.png" width="350" alt="Mascote dormindo enrolado no haori" />
+<img src="assets/mascote-dormindo.png" width="210" alt="Mascote dormindo enrolado no haori" />
 
 ### 継続は力なり
 *Consistency creates strength.*
